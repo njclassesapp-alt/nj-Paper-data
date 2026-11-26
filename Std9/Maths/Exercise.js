@@ -5441,70 +5441,88 @@ var njMathsExercise_Std9 = {
                     </div>
                 </div>`
             },
-            { 
-                "questionNumber": "સ્વાધ્યાય 8.1 - પ્રશ્ન 7",
-                "marks": 5,
-                "question": "ΔABC અને ΔDEF માં, AB = DE, AB || DE, BC = EF અને BC || EF છે. શિરોબિંદુઓ A, B અને C ને અનુક્રમે D, E અને F સાથે જોડેલા છે. સાબિત કરો કે:<br>(i) ચતુષ્કોણ ABED સમાંતરબાજુ ચતુષ્કોણ છે.<br>(ii) ચતુષ્કોણ BEFC સમાંતરબાજુ ચતુષ્કોણ છે.<br>(iii) AD || CF અને AD = CF<br>(iv) ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ છે.<br>(v) AC = DF<br>(vi) ΔABC ≅ ΔDEF", 
-                "answer": `
-                <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
-                    <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
-                        <svg viewBox="0 0 350 250" style="width:100%; max-width:350px;" xmlns="http://www.w3.org/2000/svg">
-                            <polygon points="100,50 50,150 150,150" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4"/>
-                            
-                            <polygon points="200,100 150,200 250,200" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
-                            
-                            <line x1="200" y1="100" x2="100" y2="50" stroke="#be123c" stroke-width="2"/> <line x1="150" y1="200" x2="50" y2="150" stroke="#16a34a" stroke-width="2"/> <line x1="250" y1="200" x2="150" y2="150" stroke="#ea580c" stroke-width="2"/> <text x="210" y="100" fill="#0f172a" font-weight="bold">A</text>
-                            <text x="145" y="215" fill="#0f172a" font-weight="bold">B</text>
-                            <text x="255" y="215" fill="#0f172a" font-weight="bold">C</text>
-                            
-                            <text x="90" y="45" fill="#0f172a" font-weight="bold">D</text>
-                            <text x="35" y="155" fill="#0f172a" font-weight="bold">E</text>
-                            <text x="155" y="145" fill="#0f172a" font-weight="bold">F</text>
-                        </svg>
-                    </div>
+            {
+    "questionNumber": "સ્વાધ્યાય 8.1 - પ્રશ્ન 7",
+    "marks": 4,
+    "question": "ΔABC અને ΔDEF માં, AB = DE, AB || DE, BC = EF અને BC || EF છે. શિરોબિંદુઓ A, B અને C ને અનુક્રમે D, E અને F સાથે જોડેલા છે. સાબિત કરો કે:<br>(i) ચતુષ્કોણ ABED સમાંતરબાજુ ચતુષ્કોણ છે.<br>(ii) ચતુષ્કોણ BEFC સમાંતરબાજુ ચતુષ્કોણ છે.<br>(iii) AD || CF અને AD = CF<br>(iv) ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ છે.<br>(v) AC = DF<br>(vi) ΔABC ≅ ΔDEF", 
+    "answer": `
+    <div style='background-color:#ffffff; padding:15px; border:1px solid #cbd5e1; border-radius:8px;'>
+        <div style='text-align:center; overflow-x:auto; background-color:#f8fafc; padding:15px; border-radius:8px; border:1px dashed #cbd5e1; margin-bottom:15px;'>
+            <svg viewBox="0 0 310 220" style="width:100%; max-width:340px; height:auto;" xmlns="http://www.w3.org/2000/svg">
+                <!-- શિરોબિંદુઓને જોડતા રેખાખંડો AD, BE અને CF -->
+                <line x1="75" y1="40" x2="190" y2="85" stroke="#be123c" stroke-width="1.8"/>
+                <line x1="45" y1="145" x2="160" y2="190" stroke="#16a34a" stroke-width="1.8"/>
+                <line x1="145" y1="150" x2="260" y2="195" stroke="#ea580c" stroke-width="1.8"/>
 
-                    <div style='background-color:#f0f9ff; padding:12px; border-left:4px solid #0284c7; border-radius:5px;'>
-                        <div style='font-size:14px; color:#0369a1; line-height:1.8; margin-left:10px;'>
-                            <b>(i) ચતુષ્કોણ ABED સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
-                            પક્ષમાં આપેલું છે કે, <b>AB = DE અને AB || DE</b>.<br>
-                            જો કોઈ ચતુષ્કોણમાં સામસામેની બાજુઓની <b>એક જ જોડ</b> સમાન અને સમાંતર બંને હોય, તો તે ચતુષ્કોણ સમાંતરબાજુ ચતુષ્કોણ બને છે.<br>
-                            <b style='color:#0284c7;'>&there4; ABED સમાંતરબાજુ ચતુષ્કોણ છે.</b> (આ પરથી <b>AD = BE અને AD || BE</b> થશે).<br><br>
-                            
-                            <b>(ii) ચતુષ્કોણ BEFC સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
-                            તે જ રીતે, પક્ષમાં આપેલું છે કે, <b>BC = EF અને BC || EF</b>.<br>
-                            ઉપરના નિયમ મુજબ જ:<br>
-                            <b style='color:#0284c7;'>&there4; BEFC સમાંતરબાજુ ચતુષ્કોણ છે.</b> (આ પરથી <b>CF = BE અને CF || BE</b> થશે).<br><br>
-                            
-                            <b>(iii) AD || CF અને AD = CF:</b><br>
-                            પરિણામ (i) પરથી: AD = BE અને AD || BE.<br>
-                            પરિણામ (ii) પરથી: CF = BE અને CF || BE.<br>
-                            જ્યારે બે વસ્તુઓ કોઈ એક ત્રીજી વસ્તુ (અહીં BE) ને સમાન અને સમાંતર હોય, ત્યારે તેઓ એકબીજાને પણ સમાન અને સમાંતર થાય છે.<br>
-                            <b style='color:#0284c7;'>&there4; AD = CF અને AD || CF.</b><br><br>
-                            
-                            <b>(iv) ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
-                            ઉપર પરિણામ (iii) માં આપણે સાબિત કર્યું કે AD અને CF સમાન અને સમાંતર છે.<br>
-                            તેથી ચતુષ્કોણ ACFD ની સામસામેની બાજુઓની એક જોડ સમાન અને સમાંતર થઈ ગઈ.<br>
-                            <b style='color:#0284c7;'>&there4; ACFD સમાંતરબાજુ ચતુષ્કોણ છે.</b><br><br>
-                            
-                            <b>(v) AC = DF:</b><br>
-                            ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ હોવાથી, તેની સામસામેની બાજુઓ સમાન હોય.<br>
-                            <b style='color:#0284c7;'>&there4; AC = DF.</b><br><br>
-                            
-                            <b>(vi) &Delta;ABC &cong; &Delta;DEF:</b><br>
-                            &Delta;ABC અને &Delta;DEF માં:<br>
-                            1) <b>AB = DE</b> (પક્ષમાં આપેલ છે)<br>
-                            2) <b>BC = EF</b> (પક્ષમાં આપેલ છે)<br>
-                            3) <b>AC = DF</b> (ઉપર પરિણામ v માં સાબિત કર્યું)<br>
-                            <b style='color:#be123c; font-size:16px;'>&there4; બાબાબા (SSS) એકરૂપતાના નિયમ મુજબ &Delta;ABC &cong; &Delta;DEF.</b> (સાબિત થાય છે)
-                        </div>
-                    </div>
-                </div>
+                <!-- ΔABC (ડાબી બાજુનો ત્રિકોણ) -->
+                <polygon points="75,40 45,145 145,150" fill="rgba(2, 132, 199, 0.08)" stroke="#0284c7" stroke-width="2.2" stroke-linejoin="round"/>
                 
-                <div style='background-color:#fffbeb; padding:15px; border-radius:8px; border:2px dashed #ca8a04; margin-top:15px;'>
-                    <b style='color:#b45309; font-size:16px;'>🎯 Nitesh Sir ની સ્માર્ટ ટ્રીક:</b> 
-                    <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>આ દાખલો <b>"ટ્રેનના ડબ્બા"</b> જેવો છે! એક ડબ્બો સાબિત કરો એટલે બીજો તેની સાથે આપોઆપ ખેંચાઈને સાબિત થઈ જાય. ખાલી એક જ નિયમ યાદ રાખવાનો: <b>"જો એક જોડ સમાન અને સમાંતર હોય, તો આખો ચતુષ્કોણ સમાંતરબાજુ બની જાય."</b> બસ આ જ નિયમ વારંવાર લગાવતા જાવ એટલે 6 એ 6 સાબિતી પૂરી!</p>
-                </div>`
-            },
+                <!-- ΔDEF (જમણી બાજુનો ત્રિકોણ - પાઠ્યપુસ્તક મુજબ સળંગ રેખામાં) -->
+                <polygon points="190,85 160,190 260,195" fill="rgba(15, 118, 110, 0.08)" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/>
+
+                <!-- શિરોબિંદુઓના ટપકાં -->
+                <circle cx="75" cy="40" r="3" fill="#0f172a"/>
+                <circle cx="45" cy="145" r="3" fill="#0f172a"/>
+                <circle cx="145" cy="150" r="3" fill="#0f172a"/>
+                <circle cx="190" cy="85" r="3" fill="#0f172a"/>
+                <circle cx="160" cy="190" r="3" fill="#0f172a"/>
+                <circle cx="260" cy="195" r="3" fill="#0f172a"/>
+
+                <!-- શિરોબિંદુઓના નામ -->
+                <text x="68" y="30" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">A</text>
+                <text x="28" y="152" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">B</text>
+                <text x="149" y="143" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">C</text>
+                
+                <text x="195" y="80" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">D</text>
+                <text x="147" y="208" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">E</text>
+                <text x="267" y="201" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">F</text>
+            </svg>
+        </div>
+
+        <div style='background-color:#f0f9ff; padding:12px; border-left:4px solid #0284c7; border-radius:5px;'>
+            <div style='font-size:14px; color:#0369a1; line-height:1.8; margin-left:10px;'>
+                <b>(i) ચતુષ્કોણ ABED સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
+                પક્ષમાં આપેલું છે કે, <b>AB = DE અને AB || DE</b>.<br>
+                જો કોઈ ચતુષ્કોણમાં સામસામેની બાજુઓની <b>એક જ જોડ</b> સમાન અને સમાંતર બંને હોય, તો તે ચતુષ્કોણ સમાંતરબાજુ ચતુષ્કોણ બને છે.<br>
+                <b style='color:#0284c7;'>∴ ABED સમાંતરબાજુ ચતુષ્કોણ છે.</b> (આ પરથી <b>AD = BE અને AD || BE</b> થશે).<br><br>
+                
+                <b>(ii) ચતુષ્કોણ BEFC સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
+                તે જ રીતે, પક્ષમાં આપેલું છે કે, <b>BC = EF અને BC || EF</b>.<br>
+                ઉપરના નિયમ મુજબ જ:<br>
+                <b style='color:#0284c7;'>∴ BEFC સમાંતરબાજુ ચતુષ્કોણ છે.</b> (આ પરથી <b>CF = BE અને CF || BE</b> થશે).<br><br>
+                
+                <b>(iii) AD || CF અને AD = CF:</b><br>
+                પરિણામ (i) પરથી: AD = BE અને AD || BE.<br>
+                પરિણામ (ii) પરથી: CF = BE અને CF || BE.<br>
+                જ્યારે બે વસ્તુઓ કોઈ એક ત્રીજી વસ્તુ (અહીં BE) ને સમાન અને સમાંતર હોય, ત્યારે તેઓ એકબીજાને પણ સમાન અને સમાંતર થાય છે.<br>
+                <b style='color:#0284c7;'>∴ AD = CF અને AD || CF.</b><br><br>
+                
+                <b>(iv) ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ છે:</b><br>
+                ઉપર પરિણામ (iii) માં આપણે સાબિત કર્યું કે AD અને CF સમાન અને સમાંતર છે.<br>
+                તેથી ચતુષ્કોણ ACFD ની સામસામેની બાજુઓની એક જોડ સમાન અને સમાંતર થઈ ગઈ.<br>
+                <b style='color:#0284c7;'>∴ ACFD સમાંતરબાજુ ચતુષ્કોણ છે.</b><br><br>
+                
+                <b>(v) AC = DF:</b><br>
+                ચતુષ્કોણ ACFD સમાંતરબાજુ ચતુષ્કોણ હોવાથી, તેની સામસામેની બાજુઓ સમાન હોય.<br>
+                <b style='color:#0284c7;'>∴ AC = DF.</b><br><br>
+                
+                <b>(vi) ΔABC ≅ ΔDEF:</b><br>
+                ΔABC અને ΔDEF માં:<br>
+                1) <b>AB = DE</b> (પક્ષમાં આપેલ છે)<br>
+                2) <b>BC = EF</b> (પક્ષમાં આપેલ છે)<br>
+                3) <b>AC = DF</b> (ઉપર પરિણામ v માં સાબિત કર્યું)<br>
+                <b style='color:#be123c; font-size:16px;'>∴ બાબાબા (SSS) એકરૂપતાના નિયમ મુજબ ΔABC ≅ ΔDEF.</b> (સાબિત થાય છે)
+            </div>
+        </div>
+    </div>
+    
+    <div style='background-color:#fffbeb; padding:15px; border-radius:8px; border:2px dashed #ca8a04; margin-top:15px;'>
+        <b style='color:#b45309; font-size:16px;'>🎯 Nj Classes ની સ્માર્ટ ટ્રીક:</b> 
+        <p style='margin:5px 0 0 0; font-size:15px; color:#854d0e;'>આ દાખલો <b>"ટ્રેનના ડબ્બા"</b> જેવો છે! એક ડબ્બો સાબિત કરો એટલે બીજો તેની સાથે આપોઆપ ખેંચાઈને સાબિત થઈ જાય. ખાલી એક જ નિયમ યાદ રાખવાનો: <b>"જો એક જોડ સમાન અને સમાંતર હોય, તો આખો ચતુષ્કોણ સમાંતરબાજુ બની જાય."</b> બસ આ જ નિયમ વારંવાર લગાવતા જાવ એટલે 6 એ 6 સાબિતી પૂરી!</p>
+    </div>`
+},
+         
+
                         
             { 
                 "questionNumber": "સ્વાધ્યાય 8.2 - પ્રશ્ન 1",
