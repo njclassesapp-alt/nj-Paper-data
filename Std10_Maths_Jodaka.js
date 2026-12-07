@@ -947,113 +947,616 @@ A = <span style='display:inline-block;vertical-align:middle;text-align:center;'>
 (2) જો કેન્દ્ર પાસેના ખૂણા સમાન હોય, તો બંને વૃત્તાંશનું ક્ષેત્રફળ પણ <b>સમાન</b> જ થાય.`
     },
 
-    // ---------------- પ્રકરણ 12: પૃષ્ઠફળ અને ઘનફળ ----------------
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) સમઘનનું કુલ પૃષ્ઠફળ", "(2) લંબઘનનું કુલ પૃષ્ઠફળ"], 
-        colB: ["(a) 2(lb + bh + hl)", "(b) 6l²", "(c) 4l²"], 
-        ans: "(1) - (b), (2) - (a)" 
+        // ================= પ્રકરણ 12: પૃષ્ઠફળ અને ઘનફળ (ભાગ-1: જોડકાં 1 થી 20) =================
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) સમઘનનું કુલ પૃષ્ઠફળ", "(2) લંબઘનનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 2(lb + bh + hl)", "(b) 6l²", "(c) 4l²"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) સમઘનનું કુલ પૃષ્ઠફળ:</b> સમઘનને કુલ 6 સરખા ચોરસ ફલકો (સપાટીઓ) હોય છે. દરેક ચોરસ સપાટીનું ક્ષેત્રફળ <b>l²</b> થાય. તેથી 6 સપાટીઓનું કુલ ક્ષેત્રફળ = <b>6l²</b>.<br>
+<b>(2) લંબઘનનું કુલ પૃષ્ઠફળ:</b> લંબઘનમાં સામસામેની સમાન એવી 3 જોડી લંબચોરસ સપાટીઓ (લંબાઈ l, પહોળાઈ b, ઊંચાઈ h) હોય છે. તેથી કુલ પૃષ્ઠફળ = 2lb + 2bh + 2hl = <b>2(lb + bh + hl)</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) નળાકારની વક્ર સપાટીનું ક્ષેત્રફળ", "(2) બંને છેડેથી બંધ નળાકારનું કુલ પૃષ્ઠફળ"], 
-        colB: ["(a) 2πr(r + h)", "(b) 2πrh", "(c) πr²h"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) સમઘનનું પાર્શ્વ પૃષ્ઠફળ (ચાર દીવાલોનું ક્ષેત્રફળ)", "(2) લંબઘનનું પાર્શ્વ પૃષ્ઠફળ (ચાર દીવાલોનું ક્ષેત્રફળ)"],
+        colB: ["(a) 4l²", "(b) 2h(l + b)", "(c) lbh"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) સમઘનનું પાર્શ્વ પૃષ્ઠફળ:</b> પાર્શ્વ પૃષ્ઠફળમાં ઉપરનું તળિયું (છત) અને નીચેનો પાયો ગણવામાં આવતો નથી, માત્ર આજુબાજુની 4 ચોરસ સપાટીઓ જ ગણાય છે. તેથી પાર્શ્વ પૃષ્ઠફળ = <b>4l²</b>.<br>
+<b>(2) લંબઘનનું પાર્શ્વ પૃષ્ઠફળ:</b> લંબઘનમાં ઉપર અને નીચેની સપાટી (2lb) બાદ કરતાં માત્ર ચાર દીવાલોનું ક્ષેત્રફળ = 2bh + 2hl = <b>2h(l + b)</b> (અર્થાત પાયાની પરિમિતિ × ઊંચાઈ).`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) શંકુની વક્ર સપાટીનું ક્ષેત્રફળ", "(2) શંકુનું કુલ પૃષ્ઠફળ"], 
-        colB: ["(a) πrl", "(b) πr(l + r)", "(c) (1/3)πr²h"], 
-        ans: "(1) - (a), (2) - (b)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) સમઘનનું ઘનફળ", "(2) લંબઘનનું ઘનફળ"],
+        colB: ["(a) lbh", "(b) 6l²", "(c) l³"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) સમઘનનું ઘનફળ:</b> ઘનફળ એટલે લંબાઈ × પહોળાઈ × ઊંચાઈ. સમઘનમાં ત્રણેય માપ સમાન (l) હોવાથી ઘનફળ = l × l × l = <b>l³</b>.<br>
+<b>(2) લંબઘનનું ઘનફળ:</b> લંબઘનની લંબાઈ l, પહોળાઈ b અને ઊંચાઈ h હોવાથી તેનું ઘનફળ = લંબાઈ × પહોળાઈ × ઊંચાઈ = <b>lbh</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) ગોળાની વક્ર સપાટીનું ક્ષેત્રફળ", "(2) નક્કર અર્ધગોળાનું કુલ પૃષ્ઠફળ"], 
-        colB: ["(a) 3πr²", "(b) 4πr²", "(c) 2πr²"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) નળાકારની વક્રસપાટીનું ક્ષેત્રફળ", "(2) બંધ નળાકારનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 2πr(r + h)", "(b) 2πrh", "(c) πr²h"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) નળાકારની વક્રસપાટીનું ક્ષેત્રફળ:</b> નળાકારની ગોળાકાર દીવાલને કાપીને ખોલવામાં આવે તો લંબચોરસ બને, જેની લંબાઈ વર્તુળના પરિઘ (2πr) અને પહોળાઈ ઊંચાઈ (h) જેટલી થાય. તેથી ક્ષેત્રફળ = <b>2πrh</b>.<br>
+<b>(2) બંધ નળાકારનું કુલ પૃષ્ઠફળ:</b> બંધ નળાકારમાં વક્રસપાટી (2πrh) ઉપરાંત ઉપર અને નીચેના બે વર્તુળાકાર પાયા (πr² + πr² = 2πr²) ઉમેરાય છે.<br>
+તેથી કુલ પૃષ્ઠફળ = 2πrh + 2πr² = <b>2πr(r + h)</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) નળાકારનું ઘનફળ", "(2) શંકુનું ઘનફળ"], 
-        colB: ["(a) (1/3)πr²h", "(b) πr²h", "(c) (4/3)πr³"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) નળાકારનું ઘનફળ", "(2) નળાકારના વર્તુળાકાર પાયાનું ક્ષેત્રફળ"],
+        colB: ["(a) πr²h", "(b) 2πr", "(c) πr²"],
+        ans: `(1) - (a), (2) - (c)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) નળાકારનું ઘનફળ:</b> કોઈપણ સીધા સ્તંભ (નળાકાર) નું ઘનફળ = પાયાનું ક્ષેત્રફળ × ઊંચાઈ. અહીં વર્તુળાકાર પાયાનું ક્ષેત્રફળ πr² અને ઊંચાઈ h હોવાથી ઘનફળ = <b>πr²h</b>.<br>
+<b>(2) નળાકારના પાયાનું ક્ષેત્રફળ:</b> નળાકારનો પાયો r ત્રિજ્યાવાળું વર્તુળ હોય છે, તેથી તેનું ક્ષેત્રફળ = <b>πr²</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) ગોળાનું ઘનફળ", "(2) અર્ધગોળાનું ઘનફળ"], 
-        colB: ["(a) (2/3)πr³", "(b) (4/3)πr³", "(c) 4πr²"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) શંકુની વક્રસપાટીનું ક્ષેત્રફળ", "(2) બંધ શંકુનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) πrl", "(b) πr(l + r)", "(c) (1/3)πr²h"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) શંકુની વક્રસપાટીનું ક્ષેત્રફળ:</b> r ત્રિજ્યા અને l તિર્યક (ત્રાંસી) ઊંચાઈ ધરાવતા શંકુની વક્રસપાટીનું ક્ષેત્રફળ = <b>πrl</b>.<br>
+<b>(2) બંધ શંકુનું કુલ પૃષ્ઠફળ:</b> બંધ શંકુમાં વક્રસપાટી (πrl) ની સાથે નીચેના વર્તુળાકાર પાયાનું ક્ષેત્રફળ (πr²) ઉમેરવામાં આવે છે.<br>
+તેથી કુલ પૃષ્ઠફળ = πrl + πr² = <b>πr(l + r)</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) સમઘનનું ઘનફળ", "(2) લંબઘનનું ઘનફળ"], 
-        colB: ["(a) lbh", "(b) l³", "(c) 6l²"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) શંકુનું ઘનફળ", "(2) શંકુની તિર્યક ઊંચાઈ (l)"],
+        colB: ["(a) √(r² + h²)", "(b) (1/3)πr²h", "(c) √(h² - r²)"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) શંકુનું ઘનફળ:</b> સમાન ત્રિજ્યા અને સમાન ઊંચાઈવાળા નળાકારના ઘનફળના ત્રીજા ભાગ જેટલું શંકુનું ઘનફળ હોય છે. તેથી શંકુનું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span> <b>πr²h</b>.<br>
+<b>(2) શંકુની તિર્યક ઊંચાઈ (l):</b> શંકુમાં ઊંચાઈ (h), ત્રિજ્યા (r) અને તિર્યક ઊંચાઈ (l) કાટકોણ ત્રિકોણ રચે છે, જેમાં l કર્ણ છે. પાયથાગોરસના પ્રમેય મુજબ l² = r² + h² ⇒ <b>l = √(r² + h²)</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) શંકુની તિર્યક ઊંચાઈ (l) નું સૂત્ર", "(2) શંકુના પાયાનું ક્ષેત્રફળ"], 
-        colB: ["(a) πr²", "(b) √(r² + h²)", "(c) πrl"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) ગોલકનું કુલ પૃષ્ઠફળ", "(2) ગોલકનું ઘનફળ"],
+        colB: ["(a) (4/3)πr³", "(b) 3πr²", "(c) 4πr²"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) ગોલકનું કુલ પૃષ્ઠફળ:</b> r ત્રિજ્યાવાળા ગોલકની સપાટીનું ક્ષેત્રફળ તેટલી જ ત્રિજ્યાવાળા 4 વર્તુળોના ક્ષેત્રફળ જેટલું થાય છે. તેથી ગોલકનું પૃષ્ઠફળ = <b>4πr²</b>. (ગોલક માટે વક્રસપાટી અને કુલ પૃષ્ઠફળ બંને સમાન હોય છે.)<br>
+<b>(2) ગોલકનું ઘનફળ:</b> r ત્રિજ્યાવાળા નક્કર ગોલકનું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span> <b>πr³</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) સમાન ત્રિજ્યા અને ઊંચાઈવાળા નળાકાર અને શંકુના ઘનફળનો ગુણોત્તર", "(2) સમાન ત્રિજ્યાવાળા ગોળા અને અર્ધગોળાના ઘનફળનો ગુણોત્તર"], 
-        colB: ["(a) 2:1", "(b) 3:1", "(c) 1:3"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) અર્ધગોલકની વક્રસપાટીનું ક્ષેત્રફળ", "(2) નક્કર (બંધ) અર્ધગોલકનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 3πr²", "(b) 2πr²", "(c) (2/3)πr³"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) અર્ધગોલકની વક્રસપાટીનું ક્ષેત્રફળ:</b> ગોલકને વચ્ચેથી બે સરખા ભાગમાં કાપતાં અર્ધગોલક બને છે. તેથી તેની વક્રસપાટી ગોલકના પૃષ્ઠફળ (4πr²) થી અડધી એટલે કે <b>2πr²</b> થાય.<br>
+<b>(2) બંધ અર્ધગોલકનું કુલ પૃષ્ઠફળ:</b> નક્કર અર્ધગોલકમાં વક્રસપાટી (2πr²) ઉપરાંત કાપેલા ભાગમાં એક વર્તુળાકાર સપાટી (πr²) બને છે. તેથી કુલ પૃષ્ઠફળ = 2πr² + πr² = <b>3πr²</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) 1 મીટર³ (m³) બરાબર", "(2) 1 સેમી³ (cm³) બરાબર"], 
-        colB: ["(a) 1 મિલિલિટર (ml)", "(b) 1000 લિટર", "(c) 100 લિટર"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) અર્ધગોલકનું ઘનફળ", "(2) અર્ધગોલકની વર્તુળાકાર કિનારીનો પરિઘ"],
+        colB: ["(a) (2/3)πr³", "(b) (4/3)πr³", "(c) 2πr"],
+        ans: `(1) - (a), (2) - (c)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) અર્ધગોલકનું ઘનફળ:</b> અર્ધગોલકનું ઘનફળ ગોલકના ઘનફળ (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πr³) કરતાં અડધું થાય છે. તેથી ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>2</span></span> × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πr³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span><b>πr³</b>.<br>
+<b>(2) વર્તુળાકાર કિનારીનો પરિઘ:</b> અર્ધગોલકનો ખુલ્લો ભાગ r ત્રિજ્યાવાળું વર્તુળ હોય છે, જેનો પરિઘ = <b>2πr</b> થાય.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) 7 સેમી ત્રિજ્યાવાળા ગોળાનું પૃષ્ઠફળ", "(2) 7 સેમી ત્રિજ્યાવાળા અર્ધગોળાની વક્ર સપાટી"], 
-        colB: ["(a) 616 સેમી²", "(b) 308 સેમી²", "(c) 154 સેમી²"], 
-        ans: "(1) - (a), (2) - (b)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) એક છેડેથી ખુલ્લા નળાકાર (જેમ કે ગ્લાસ) નું કુલ પૃષ્ઠફળ", "(2) ઉપરથી ખુલ્લા લંબઘન ટાંકાનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 2h(l + b) + lb", "(b) 2πrh + 2πr²", "(c) 2πrh + πr²"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) એક છેડેથી ખુલ્લો નળાકાર:</b> ગ્લાસ જેવા આકારમાં આજુબાજુની વક્રસપાટી (2πrh) અને નીચેનું એક જ વર્તુળાકાર તળિયું (πr²) હોય છે, જ્યારે ઉપરનો ભાગ ખુલ્લો હોય છે. તેથી કુલ પૃષ્ઠફળ = <b>2πrh + πr²</b>.<br>
+<b>(2) ઉપરથી ખુલ્લો લંબઘન ટાંકો:</b> આમાં ચાર દીવાલોનું ક્ષેત્રફળ 2h(l + b) અને નીચેના તળિયાનું ક્ષેત્રફળ (lb) ઉમેરાય છે (છત ગણાતી નથી). તેથી કુલ પૃષ્ઠફળ = <b>2h(l + b) + lb</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) જો ગોળાની ત્રિજ્યા બમણી થાય તો નવું પૃષ્ઠફળ", "(2) જો ગોળાની ત્રિજ્યા બમણી થાય તો નવું ઘનફળ"], 
-        colB: ["(a) 8 ગણું થાય", "(b) 4 ગણું થાય", "(c) 2 ગણું થાય"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) સમઘનના વિકર્ણની લંબાઈ", "(2) લંબઘનના વિકર્ણની લંબાઈ"],
+        colB: ["(a) √(l² + b² + h²)", "(b) √3 l", "(c) √2 l"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) સમઘનનો વિકર્ણ:</b> સમઘનની અંદર મૂકી શકાય તેવા લાંબામાં લાંબા સળિયાની લંબાઈ = √(l² + l² + l²) = √(3l²) = <b>√3 l</b>.<br>
+<b>(2) લંબઘનનો વિકર્ણ:</b> l લંબાઈ, b પહોળાઈ અને h ઊંચાઈવાળા લંબઘનના વિકર્ણની લંબાઈ = <b>√(l² + b² + h²)</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:<br>આકૃતિમાં એક દવાની કૅપ્સ્યૂલ (નળાકારના બંને છેડે અર્ધગોલક) છે.<br><div style='width:50px;height:20px;background:#ddd;border-radius:10px; border:1px solid #000; margin-top:5px;'></div>", 
-        colA: ["(1) આ પદાર્થનું કુલ પૃષ્ઠફળ", "(2) આ પદાર્થનું કુલ ઘનફળ"], 
-        colB: ["(a) નળાકારની વક્રસપાટી + 2(અર્ધગોળાની વક્રસપાટી)", "(b) નળાકારનું ઘનફળ + 2(અર્ધગોળાનું ઘનફળ)", "(c) ગોળાનું પૃષ્ઠફળ"], 
-        ans: "(1) - (a), (2) - (b)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 1 મી³ બરાબર કેટલા લિટર થાય?", "(2) 1 લિટર બરાબર કેટલા સેમી³ થાય?"],
+        colB: ["(a) 1000 સેમી³", "(b) 100 લિટર", "(c) 1000 લિટર"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) 1 મી³ = 1000 લિટર:</b> 1 મીટર = 100 સેમી થાય. તેથી 1 મી³ = 100 × 100 × 100 = 10,00,000 સેમી³. હવે 1000 સેમી³ = 1 લિટર હોવાથી 10,00,000 ÷ 1000 = <b>1000 લિટર</b>.<br>
+<b>(2) 1 લિટર = 1000 સેમી³:</b> પ્રવાહીની ક્ષમતા (લિટર) અને ઘનફળ (સેમી³) વચ્ચેનો આ મૂળભૂત સંબંધ છે જે દાખલા ગણવા માટે ખાસ ઉપયોગી છે.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) 10 સેમી બાજુવાળા સમઘનનું કુલ પૃષ્ઠફળ", "(2) 10 સેમી બાજુવાળા સમઘનનું ઘનફળ"], 
-        colB: ["(a) 1000 સેમી³", "(b) 600 સેમી²", "(c) 100 સેમી²"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) સમાન ત્રિજ્યા (r) અને ઊંચાઈ (h) વાળા નળાકાર અને શંકુના ઘનફળનો ગુણોત્તર", "(2) સમાન ત્રિજ્યા (r) અને h = r ઊંચાઈવાળા નળાકાર અને અર્ધગોલકના ઘનફળનો ગુણોત્તર"],
+        colB: ["(a) 3 : 2", "(b) 3 : 1", "(c) 2 : 1"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) નળાકાર : શંકુનું ઘનફળ</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">πr²h</span><br><span>(1/3)πr²h</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">3</span><br><span>1</span></span> = <b>3 : 1</b>.<br>
+<b>(2) નળાકાર : અર્ધગોલકનું ઘનફળ (જ્યારે h = r):</b><br>
+નળાકારનું ઘનફળ = πr²h = πr²(r) = πr³.<br>
+અર્ધગોલકનું ઘનફળ = (2/3)πr³.<br>
+ગુણોત્તર = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">πr³</span><br><span>(2/3)πr³</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">3</span><br><span>2</span></span> = <b>3 : 2</b>.`
     },
-    { 
-        chapter: 12, marks: 2, 
-        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
-        colA: ["(1) અર્ધગોળાના પાયાનું ક્ષેત્રફળ", "(2) નળાકારના પાયાનો પરિઘ"], 
-        colB: ["(a) 2πr", "(b) πr²", "(c) 2πrh"], 
-        ans: "(1) - (b), (2) - (a)" 
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) સમાન ત્રિજ્યા (r) વાળા ગોલક અને બંધ અર્ધગોલકના કુલ પૃષ્ઠફળનો ગુણોત્તર", "(2) સમાન ત્રિજ્યા (r) વાળા ગોલક અને અર્ધગોલકના ઘનફળનો ગુણોત્તર"],
+        colB: ["(a) 2 : 1", "(b) 4 : 3", "(c) 3 : 2"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) કુલ પૃષ્ઠફળનો ગુણોત્તર:</b> ગોલકનું કુલ પૃષ્ઠફળ = 4πr² અને બંધ અર્ધગોલકનું કુલ પૃષ્ઠફળ = 3πr².<br>
+ગુણોત્તર = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">4πr²</span><br><span>3πr²</span></span> = <b>4 : 3</b>.<br>
+<b>(2) ઘનફળનો ગુણોત્તર:</b> ગોલકનું ઘનફળ = (4/3)πr³ અને અર્ધગોલકનું ઘનફળ = (2/3)πr³.<br>
+ગુણોત્તર = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">(4/3)πr³</span><br><span>(2/3)πr³</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">4</span><br><span>2</span></span> = <b>2 : 1</b>.`
     },
-    // ---------------- પ્રકરણ 13: આંકડાશાસ્ત્ર ----------------
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) શંકુની ઊંચાઈ (h) શોધવાનું સૂત્ર", "(2) શંકુની ત્રિજ્યા (r) શોધવાનું સૂત્ર"],
+        colB: ["(a) √(l² - h²)", "(b) √(l² + h²)", "(c) √(l² - r²)"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+શંકુ માટે પાયથાગોરસના સંબંધ મુજબ: <b>l² = r² + h²</b> (જ્યાં l = તિર્યક ઊંચાઈ, r = ત્રિજ્યા, h = ઊંચાઈ).<br>
+<b>(1) ઊંચાઈ (h):</b> h² = l² - r² ⇒ બંને બાજુ વર્ગમૂળ લેતાં <b>h = √(l² - r²)</b>.<br>
+<b>(2) ત્રિજ્યા (r):</b> r² = l² - h² ⇒ બંને બાજુ વર્ગમૂળ લેતાં <b>r = √(l² - h²)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) d વ્યાસવાળા ગોલકનું કુલ પૃષ્ઠફળ", "(2) d વ્યાસવાળા ગોલકનું ઘનફળ"],
+        colB: ["(a) (1/6)πd³", "(b) πd²", "(c) (1/3)πd³"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+અહીં વ્યાસ d હોવાથી ત્રિજ્યા <b>r = d/2</b> થાય.<br>
+<b>(1) ગોલકનું પૃષ્ઠફળ</b> = 4πr² = 4π(d/2)² = 4π × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">d²</span><br><span>4</span></span> = <b>πd²</b>.<br>
+<b>(2) ગોલકનું ઘનફળ</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πr³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>π(d/2)³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>π × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">d³</span><br><span>8</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>6</span></span><b>πd³</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) R બાહ્ય અને r આંતરિક ત્રિજ્યાવાળા પોલા નળાકારની ધાતુનું ઘનફળ", "(2) R બાહ્ય અને r આંતરિક ત્રિજ્યાવાળા પોલા ગોલકની ધાતુનું ઘનફળ"],
+        colB: ["(a) (4/3)π(R³ - r³)", "(b) πh(R² - r²)", "(c) 2πh(R + r)"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+પોલા પદાર્થની ધાતુનું ઘનફળ = બહારનું ઘનફળ - અંદરના પોલાણનું ઘનફળ.<br>
+<b>(1) પોલો નળાકાર:</b> πR²h - πr²h = <b>πh(R² - r²)</b>.<br>
+<b>(2) પોલો ગોલક:</b> (4/3)πR³ - (4/3)πr³ = <b>(4/3)π(R³ - r³)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) a ધારવાળા સમઘનમાં સમાઈ શકે તેવા મોટામાં મોટા ગોલકની ત્રિજ્યા", "(2) a ધારવાળા સમઘનમાં સમાઈ શકે તેવા મોટામાં મોટા ગોલકનું ઘનફળ"],
+        colB: ["(a) (1/6)πa³", "(b) a/2", "(c) (4/3)πa³"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) ગોલકની ત્રિજ્યા:</b> a બાજુવાળા સમઘનની અંદર બરાબર ફિટ થાય તેવા મોટામાં મોટા ગોલકનો વ્યાસ સમઘનની બાજુ જેટલો (d = a) થાય. તેથી ત્રિજ્યા <b>r = a/2</b>.<br>
+<b>(2) ગોલકનું ઘનફળ:</b> ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πr³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>π(a/2)³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>π × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">a³</span><br><span>8</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>6</span></span><b>πa³</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યાવાળા અર્ધગોલકમાં સમાઈ શકે તેવા મોટામાં મોટા શંકુનું ઘનફળ", "(2) r ત્રિજ્યાવાળા અર્ધગોલકમાં સમાઈ શકે તેવા મોટામાં મોટા શંકુની તિર્યક ઊંચાઈ (l)"],
+        colB: ["(a) (1/3)πr³", "(b) √2 r", "(c) (2/3)πr³"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+r ત્રિજ્યાવાળા અર્ધગોલકમાં સમાઈ શકે તેવા મોટામાં મોટા શંકુની પાયાની ત્રિજ્યા = <b>r</b> અને મહત્તમ ઊંચાઈ (h) પણ અર્ધગોલકની ત્રિજ્યા જેટલી જ એટલે કે <b>h = r</b> થાય.<br>
+<b>(1) શંકુનું ઘનફળ</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²(r) = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span><b>πr³</b>.<br>
+<b>(2) તિર્યક ઊંચાઈ (l)</b> = √(r² + h²) = √(r² + r²) = √(2r²) = <b>√2 r</b>.`
+    },
+        // ================= પ્રકરણ 12: પૃષ્ઠફળ અને ઘનફળ (ભાગ-2: જોડકાં 21 થી 40) =================
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યાના અર્ધગોલક પર તેટલી જ ત્રિજ્યા અને l તિર્યક ઊંચાઈનો શંકુ ગોઠવી બનાવેલા રમકડાનું કુલ પૃષ્ઠફળ", "(2) r ત્રિજ્યાના અર્ધગોલક પર તેટલી જ ત્રિજ્યા અને h ઊંચાઈનો શંકુ ગોઠવી બનાવેલા રમકડાનું કુલ ઘનફળ"],
+        colB: ["(a) πr(2r + l)", "(b) (1/3)πr²(2r + h)", "(c) 3πr² + πrl"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) રમકડાનું કુલ પૃષ્ઠફળ:</b> અર્ધગોલક અને શંકુના વર્તુળાકાર પાયા એકબીજા સાથે જોડાઈને ઢંકાઈ જાય છે, તેથી માત્ર બંનેની વક્રસપાટીનો સરવાળો થાય.<br>
+કુલ પૃષ્ઠફળ = અર્ધગોલકની વક્રસપાટી + શંકુની વક્રસપાટી = 2πr² + πrl = <b>πr(2r + l)</b>.<br>
+<b>(2) રમકડાનું કુલ ઘનફળ:</b> અર્ધગોલકનું ઘનફળ + શંકુનું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>πr³ + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span><b>πr²(2r + h)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યા અને h નળાકારીય લંબાઈ ધરાવતી કેપ્સ્યૂલ (બંને છેડે અર્ધગોલક) નું કુલ પૃષ્ઠફળ", "(2) ઉપરોક્ત કેપ્સ્યૂલનું કુલ ઘનફળ"],
+        colB: ["(a) πr²(h + 4r/3)", "(b) 2πr(h + r)", "(c) 2πr(h + 2r)"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+દવાની કેપ્સ્યૂલ વચ્ચેથી નળાકાર અને બંને છેડે બે અર્ધગોલક (કુલ 1 આખો ગોલક) થી બનેલી હોય છે.<br>
+<b>(1) કુલ પૃષ્ઠફળ:</b> નળાકારની વક્રસપાટી + 2 × અર્ધગોલકની વક્રસપાટી = 2πrh + 2(2πr²) = 2πrh + 4πr² = <b>2πr(h + 2r)</b>.<br>
+<b>(2) કુલ ઘનફળ:</b> નળાકારનું ઘનફળ + 2 × અર્ધગોલકનું ઘનફળ = πr²h + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πr³ = <b>πr²(h + 4r/3)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યા અને h ઊંચાઈના નળાકાર પર l તિર્યક ઊંચાઈનો શંકુ ગોઠવી બનાવેલા તંબુમાં વપરાતા કેનવાસનું ક્ષેત્રફળ (તળિયા સિવાય)", "(2) બંધ તળિયા સાથેના ઉપર મુજબના નક્કર પદાર્થનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) πr(2h + l + r)", "(b) πr(2h + l)", "(c) πr(h + l)"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) તંબુના કેનવાસનું ક્ષેત્રફળ:</b> તંબુનું તળિયું જમીન પર હોય છે, તેથી તેમાં કેનવાસ વપરાતું નથી. માત્ર નળાકાર અને શંકુની વક્રસપાટી ગણાય.<br>
+કેનવાસનું ક્ષેત્રફળ = 2πrh + πrl = <b>πr(2h + l)</b>.<br>
+<b>(2) બંધ તળિયા સાથે કુલ પૃષ્ઠફળ:</b> આમાં નીચેના વર્તુળાકાર પાયાનું ક્ષેત્રફળ (πr²) પણ ઉમેરાય છે.<br>
+કુલ પૃષ્ઠફળ = 2πrh + πrl + πr² = <b>πr(2h + l + r)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યા અને h નળાકારીય ઊંચાઈ ધરાવતી કસનળી (એક છેડે અર્ધગોલક, બીજો છેડો ખુલ્લો) નું બહારનું પૃષ્ઠફળ", "(2) આ કસનળીની કુલ ક્ષમતા (ઘનફળ)"],
+        colB: ["(a) 2πr(h + r)", "(b) πr²(h + 2r/3)", "(c) 2πr(h + 2r)"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+કસનળીનો ઉપરનો છેડો ખુલ્લો હોય છે અને નીચેનો છેડો એક અર્ધગોલકથી બંધ હોય છે.<br>
+<b>(1) બહારનું પૃષ્ઠફળ:</b> નળાકારની વક્રસપાટી + અર્ધગોલકની વક્રસપાટી = 2πrh + 2πr² = <b>2πr(h + r)</b>.<br>
+<b>(2) કુલ ઘનફળ:</b> નળાકારનું ઘનફળ + અર્ધગોલકનું ઘનફળ = πr²h + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>πr³ = <b>πr²(h + 2r/3)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યા અને h ઊંચાઈના નળાકારના બંને છેડેથી r ત્રિજ્યાના અર્ધગોલક કાપી લેતાં વધેલા પદાર્થનું કુલ પૃષ્ઠફળ", "(2) ઉપરોક્ત રીતે વધેલા પદાર્થનું ઘનફળ"],
+        colB: ["(a) πr²(h - 4r/3)", "(b) 2πr(h - 2r)", "(c) 2πr(h + 2r)"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) કુલ પૃષ્ઠફળ:</b> જ્યારે નળાકારમાંથી અર્ધગોલક કોતરીને કાઢવામાં આવે ત્યારે અંદર ખાડા જેવી નવી વક્રસપાટી બને છે, જેને સ્પર્શી શકાય છે. તેથી બંને અર્ધગોલકની વક્રસપાટી <b>ઉમેરાય</b> છે.<br>
+કુલ પૃષ્ઠફળ = 2πrh + 2(2πr²) = 2πrh + 4πr² = <b>2πr(h + 2r)</b>.<br>
+<b>(2) બાકી રહેલું ઘનફળ:</b> લાકડું કાપીને દૂર કર્યું હોવાથી બંને અર્ધગોલકનું ઘનફળ <b>બાદ</b> થાય છે.<br>
+ઘનફળ = πr²h - 2(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>πr³) = <b>πr²(h - 4r/3)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યા અને h ઊંચાઈના નક્કર નળાકારમાંથી તેટલી જ ત્રિજ્યા અને ઊંચાઈનો શંકુ (તિર્યક ઊંચાઈ l) કાપી લેતાં વધેલા પદાર્થનું કુલ પૃષ્ઠફળ", "(2) આ રીતે વધેલા પદાર્થનું ઘનફળ"],
+        colB: ["(a) (2/3)πr²h", "(b) πr(2h + r + l)", "(c) (1/3)πr²h"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) કુલ પૃષ્ઠફળ:</b> વધેલા પદાર્થમાં બહારની નળાકાર વક્રસપાટી (2πrh), નીચેનો બંધ વર્તુળાકાર પાયો (πr²) અને અંદર કોતરેલા શંકુની વક્રસપાટી (πrl) હોય છે.<br>
+તેથી કુલ પૃષ્ઠફળ = 2πrh + πr² + πrl = <b>πr(2h + r + l)</b>.<br>
+<b>(2) વધેલા પદાર્થનું ઘનફળ:</b> નળાકારનું ઘનફળ - શંકુનું ઘનફળ = πr²h - <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span><b>πr²h</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) a બાજુવાળા સમઘન પર a વ્યાસનો અર્ધગોલક મૂકતાં બનતા પદાર્થનું કુલ પૃષ્ઠફળ", "(2) a બાજુવાળા સમઘનમાંથી a વ્યાસનો અર્ધગોલક કોતરીને કાપી લેતાં વધેલા પદાર્થનું ઘનફળ"],
+        colB: ["(a) (a²/4)(24 + π)", "(b) (a³/12)(12 - π)", "(c) 6a² - (πa²/4)"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+અહીં અર્ધગોલકનો વ્યાસ = a હોવાથી ત્રિજ્યા <b>r = a/2</b> થાય.<br>
+<b>(1) કુલ પૃષ્ઠફળ:</b> સમઘનનું કુલ પૃષ્ઠફળ - અર્ધગોલકના પાયાનું ક્ષેત્રફળ + અર્ધગોલકની વક્રસપાટી<br>
+= 6a² - πr² + 2πr² = 6a² + πr² = 6a² + π(a/2)² = 6a² + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">πa²</span><br><span>4</span></span> = <b>(a²/4)(24 + π)</b>. <i>(નોંધ: અર્ધગોલક અંદરથી કાપી લેવામાં આવે તો પણ કુલ પૃષ્ઠફળ આ જ રહે છે!)</i><br>
+<b>(2) વધેલા પદાર્થનું ઘનફળ:</b> સમઘનનું ઘનફળ - અર્ધગોલકનું ઘનફળ<br>
+= a³ - <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>π(a/2)³ = a³ - <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>π(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">a³</span><br><span>8</span></span>) = a³ - <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">πa³</span><br><span>12</span></span> = <b>(a³/12)(12 - π)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 4 સેમી બાજુવાળા બે સમઘનોને છેડેથી જોડતાં બનતા લંબઘનનું કુલ પૃષ્ઠફળ", "(2) આ રીતે બનતા લંબઘનનું ઘનફળ"],
+        colB: ["(a) 192 સેમી²", "(b) 128 સેમી³", "(c) 160 સેમી²"],
+        ans: `(1) - (c), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+4 સેમી બાજુવાળા બે સમઘનને જોડવાથી બનતા લંબઘનની લંબાઈ <b>l = 4 + 4 = 8 સેમી</b>, પહોળાઈ <b>b = 4 સેમી</b> અને ઊંચાઈ <b>h = 4 સેમી</b> થાય.<br>
+<b>(1) કુલ પૃષ્ઠફળ</b> = 2(lb + bh + hl) = 2(8×4 + 4×4 + 4×8) = 2(32 + 16 + 32) = 2(80) = <b>160 સેમી²</b>.<br>
+<b>(2) ઘનફળ</b> = l × b × h = 8 × 4 × 4 = <b>128 સેમી³</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) a બાજુવાળા બે સમઘનોને છેડેથી જોડતાં બનતા લંબઘનનું કુલ પૃષ્ઠફળ", "(2) a બાજુવાળા ત્રણ સમઘનોને એક હરોળમાં જોડતાં બનતા લંબઘનનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 14a²", "(b) 10a²", "(c) 12a²"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) બે સમઘન જોડતાં:</b> l = 2a, b = a, h = a.<br>
+કુલ પૃષ્ઠફળ = 2(2a×a + a×a + a×2a) = 2(5a²) = <b>10a²</b>. (અથવા કુલ 12 ફલકોમાંથી 2 અંદરની ફલકો ઢંકાઈ જતાં 10a² વધે.)<br>
+<b>(2) ત્રણ સમઘન જોડતાં:</b> l = 3a, b = a, h = a.<br>
+કુલ પૃષ્ઠફળ = 2(3a×a + a×a + a×3a) = 2(7a²) = <b>14a²</b>. (કુલ 18 ફલકોમાંથી 4 ફલકો અંદર ઢંકાઈ જતાં 14a² વધે.)`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) એક છેડેથી છોલેલી (અણીદાર) પેન્સિલ કયા આકારોનું સંયોજન છે?", "(2) દવાની કેપ્સ્યૂલ કયા આકારોનું સંયોજન છે?"],
+        colB: ["(a) એક નળાકાર અને બે અર્ધગોલક", "(b) એક નળાકાર અને એક શંકુ", "(c) બે શંકુ અને એક ગોલક"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) છોલેલી પેન્સિલ:</b> પેન્સિલનો મુખ્ય લાંબો ભાગ <b>નળાકાર</b> હોય છે અને છોલેલો અણીદાર ભાગ <b>શંકુ</b> આકારનો હોય છે.<br>
+<b>(2) દવાની કેપ્સ્યૂલ:</b> કેપ્સ્યૂલનો વચ્ચેનો ભાગ <b>નળાકાર</b> અને બંને છેડાના ગોળાકાર ભાગો <b>બે અર્ધગોલક</b> હોય છે.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) ગિલ્લી-દંડાની ગિલ્લી કયા આકારોનું સંયોજન છે?", "(2) કડિયાનો ઓળંબો (સાહૂલ / Plumbline) કયા આકારોનું સંયોજન છે?"],
+        colB: ["(a) એક અર્ધગોલક અને એક શંકુ", "(b) બે અર્ધગોલક અને એક શંકુ", "(c) એક નળાકાર અને બે શંકુ"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) ગિલ્લી:</b> ગિલ્લીનો વચ્ચેનો ભાગ <b>નળાકાર</b> હોય છે અને બંને છેડા અણીદાર હોવાથી ત્યાં <b>બે શંકુ</b> જોડાયેલા હોય છે.<br>
+<b>(2) ઓળંબો (સાહૂલ):</b> ઓળંબાનો ઉપરનો ગોળાકાર ભાગ <b>અર્ધગોલક</b> અને નીચેનો અણીદાર ભાગ <b>શંકુ</b> આકારનો હોય છે.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યા અને h જાડાઈ ધરાવતા ₹5 ના સિક્કાનું ઘનફળ", "(2) r ત્રિજ્યા અને h જાડાઈ ધરાવતા ₹5 ના સિક્કાનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 2πr(r + h)", "(b) πr²h", "(c) πr²"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+સિક્કાને વર્તુળાકાર સપાટી ઉપરાંત થોડી જાડાઈ (h) પણ હોય છે, તેથી તે ભૌમિતિક રીતે <b>નળાકાર</b> આકારનો ગણાય છે.<br>
+<b>(1) સિક્કાનું ઘનફળ</b> = નળાકારનું ઘનફળ = <b>πr²h</b>.<br>
+<b>(2) સિક્કાનું કુલ પૃષ્ઠફળ</b> = બંધ નળાકારનું કુલ પૃષ્ઠફળ = <b>2πr(r + h)</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 1 સેમી ત્રિજ્યાવાળા અર્ધગોલક પર 1 સેમી ત્રિજ્યા અને 1 સેમી ઊંચાઈનો શંકુ મૂકી બનાવેલા પદાર્થનું ઘનફળ", "(2) 3 સેમી ત્રિજ્યાવાળા અર્ધગોલક પર 3 સેમી ત્રિજ્યા અને 4 સેમી ઊંચાઈનો શંકુ મૂકી બનાવેલા પદાર્થની કુલ ઊંચાઈ"],
+        colB: ["(a) 7 સેમી", "(b) π સેમી³", "(c) 2π સેમી³"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) પદાર્થનું ઘનફળ:</b> અહીં r = 1 સેમી અને h = 1 સેમી છે.<br>
+કુલ ઘનફળ = અર્ધગોલકનું ઘનફળ + શંકુનું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>π(1)³ + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>π(1)²(1) = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>π + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>π = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">3</span><br><span>3</span></span>π = <b>π સેમી³</b>.<br>
+<b>(2) કુલ ઊંચાઈ:</b> અર્ધગોલકની ઊંચાઈ તેની ત્રિજ્યા (3 સેમી) જેટલી જ હોય છે. તેથી કુલ ઊંચાઈ = અર્ધગોલકની ત્રિજ્યા + શંકુની ઊંચાઈ = 3 + 4 = <b>7 સેમી</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 3 સેમી ત્રિજ્યા અને 4 સેમી ઊંચાઈ ધરાવતા શંકુની તિર્યક ઊંચાઈ (l)", "(2) 3 સેમી ત્રિજ્યા અને 4 સેમી ઊંચાઈ ધરાવતા શંકુની વક્રસપાટીનું ક્ષેત્રફળ"],
+        colB: ["(a) 15π સેમી²", "(b) 12π સેમી²", "(c) 5 સેમી"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) તિર્યક ઊંચાઈ (l):</b> l = √(r² + h²) = √(3² + 4²) = √(9 + 16) = √25 = <b>5 સેમી</b>.<br>
+<b>(2) શંકુની વક્રસપાટીનું ક્ષેત્રફળ:</b> πrl = π × 3 × 5 = <b>15π સેમી²</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 7 સેમી ત્રિજ્યાવાળા ગોલકનું કુલ પૃષ્ઠફળ", "(2) 7 સેમી ત્રિજ્યાવાળા બંધ અર્ધગોલકનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 462 સેમી²", "(b) 616 સેમી²", "(c) 308 સેમી²"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+અહીં r = 7 સેમી અને π = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">22</span><br><span>7</span></span> લેતાં, πr² = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">22</span><br><span>7</span></span> × 7 × 7 = 154 સેમી² થાય.<br>
+<b>(1) ગોલકનું કુલ પૃષ્ઠફળ</b> = 4πr² = 4 × 154 = <b>616 સેમી²</b>.<br>
+<b>(2) બંધ અર્ધગોલકનું કુલ પૃષ્ઠફળ</b> = 3πr² = 3 × 154 = <b>462 સેમી²</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 7 સેમી ત્રિજ્યાવાળા પોલા અર્ધગોલકની વક્રસપાટીનું ક્ષેત્રફળ", "(2) 7 સેમી ત્રિજ્યા અને 6 સેમી ઊંચાઈવાળા પોલા નળાકારની વક્રસપાટીનું ક્ષેત્રફળ"],
+        colB: ["(a) 264 સેમી²", "(b) 572 સેમી²", "(c) 308 સેમી²"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) અર્ધગોલકની વક્રસપાટી</b> = 2πr² = 2 × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">22</span><br><span>7</span></span> × 7 × 7 = 44 × 7 = <b>308 સેમી²</b>.<br>
+<b>(2) નળાકારની વક્રસપાટી</b> = 2πrh = 2 × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">22</span><br><span>7</span></span> × 7 × 6 = 44 × 6 = <b>264 સેમી²</b>.<br>
+<i>(ખાસ નોંધ: આ બંનેને જોડીને બનાવેલા પાત્રનું કુલ અંદરનું પૃષ્ઠફળ = 308 + 264 = 572 સેમી² થાય, જે સ્વાધ્યાય 12.1 નો દાખલો 2 છે!)</i>`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 7 સેમી ત્રિજ્યા અને 10 સેમી ઊંચાઈ ધરાવતા નળાકારની વક્રસપાટીનું ક્ષેત્રફળ", "(2) 7 સેમી ત્રિજ્યા અને 10 સેમી ઊંચાઈ ધરાવતા નળાકારનું ઘનફળ"],
+        colB: ["(a) 440 સેમી²", "(b) 1540 સેમી³", "(c) 748 સેમી²"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+અહીં r = 7 સેમી અને h = 10 સેમી છે.<br>
+<b>(1) નળાકારની વક્રસપાટી</b> = 2πrh = 2 × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">22</span><br><span>7</span></span> × 7 × 10 = 44 × 10 = <b>440 સેમી²</b>.<br>
+<b>(2) નળાકારનું ઘનફળ</b> = πr²h = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">22</span><br><span>7</span></span> × 7 × 7 × 10 = 154 × 10 = <b>1540 સેમી³</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 5 સેમી ત્રિજ્યા અને 12 સેમી ઊંચાઈ ધરાવતા શંકુનું ઘનફળ", "(2) 5 સેમી ત્રિજ્યા અને 12 સેમી ઊંચાઈ ધરાવતા બંધ શંકુનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 90π સેમી²", "(b) 100π સેમી³", "(c) 65π સેમી²"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+અહીં r = 5 સેમી અને h = 12 સેમી છે.<br>
+<b>(1) શંકુનું ઘનફળ</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span> × π × 5² × 12 = π × 25 × 4 = <b>100π સેમી³</b>.<br>
+<b>(2) બંધ શંકુનું કુલ પૃષ્ઠફળ:</b> પહેલા તિર્યક ઊંચાઈ l = √(r² + h²) = √(5² + 12²) = √(25 + 144) = √169 = 13 સેમી.<br>
+હવે કુલ પૃષ્ઠફળ = πr(l + r) = π × 5 × (13 + 5) = 5π × 18 = <b>90π સેમી²</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 125 સેમી³ ઘનફળ ધરાવતા સમઘનનું કુલ પૃષ્ઠફળ", "(2) 216 સેમી² કુલ પૃષ્ઠફળ ધરાવતા સમઘનનું ઘનફળ"],
+        colB: ["(a) 150 સેમી²", "(b) 216 સેમી³", "(c) 100 સેમી²"],
+        ans: `(1) - (a), (2) - (b)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1)</b> સમઘનનું ઘનફળ l³ = 125 સેમી³ ⇒ l = ∛125 = <b>5 સેમી</b>.<br>
+તેથી કુલ પૃષ્ઠફળ = 6l² = 6 × 5² = 6 × 25 = <b>150 સેમી²</b>.<br>
+<b>(2)</b> સમઘનનું કુલ પૃષ્ઠફળ 6l² = 216 સેમી² ⇒ l² = 216 ÷ 6 = 36 ⇒ l = <b>6 સેમી</b>.<br>
+તેથી ઘનફળ = l³ = 6³ = <b>216 સેમી³</b>. <i>(નોંધ: 6 એકમ બાજુવાળા સમઘનનું પૃષ્ઠફળ અને ઘનફળ સંખ્યાત્મક રીતે સમાન હોય છે.)</i>`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) જો એક ગોલકના કુલ પૃષ્ઠફળ અને ઘનફળના સંખ્યાત્મક મૂલ્યો સમાન હોય, તો તેની ત્રિજ્યા (r)", "(2) જો એક નક્કર અર્ધગોલકના કુલ પૃષ્ઠફળ અને ઘનફળના સંખ્યાત્મક મૂલ્યો સમાન હોય, તો તેની ત્રિજ્યા (r)"],
+        colB: ["(a) 4.5 એકમ", "(b) 3 એકમ", "(c) 6 એકમ"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) ગોલક માટે:</b> કુલ પૃષ્ઠફળ = ઘનફળ ⇒ 4πr² = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πr³.<br>
+બંને બાજુથી 4πr² ઉડાડતાં 1 = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">r</span><br><span>3</span></span> ⇒ <b>r = 3 એકમ</b>.<br>
+<b>(2) નક્કર અર્ધગોલક માટે:</b> કુલ પૃષ્ઠફળ = ઘનફળ ⇒ 3πr² = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>πr³.<br>
+બંને બાજુથી πr² ઉડાડતાં 3 = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2r</span><br><span>3</span></span> ⇒ 2r = 9 ⇒ r = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">9</span><br><span>2</span></span> = <b>4.5 એકમ</b>.`
+    },
+        // ================= પ્રકરણ 12: પૃષ્ઠફળ અને ઘનફળ (ભાગ-3: જોડકાં 41 થી 60) =================
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) જો સમઘનની બાજુની લંબાઈ બમણી કરવામાં આવે, તો તેનું કુલ પૃષ્ઠફળ મૂળ પૃષ્ઠફળ કરતાં કેટલા ગણું થાય?", "(2) જો સમઘનની બાજુની લંબાઈ બમણી કરવામાં આવે, તો તેનું ઘનફળ મૂળ ઘનફળ કરતાં કેટલા ગણું થાય?"],
+        colB: ["(a) 8 ગણું", "(b) 4 ગણું", "(c) 2 ગણું"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+ધારો કે સમઘનની મૂળ બાજુ <b>l</b> છે, તો નવી બાજુ <b>L = 2l</b> થાય.<br>
+<b>(1) નવું કુલ પૃષ્ઠફળ</b> = 6L² = 6(2l)² = 6(4l²) = <b>4</b> × (6l²). તેથી કુલ પૃષ્ઠફળ <b>4 ગણું</b> થાય.<br>
+<b>(2) નવું ઘનફળ</b> = L³ = (2l)³ = <b>8</b>l³. તેથી ઘનફળ <b>8 ગણું</b> થાય.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) જો ગોલકની ત્રિજ્યા અડધી કરવામાં આવે, તો તેનું કુલ પૃષ્ઠફળ મૂળ પૃષ્ઠફળના કેટલામાં ભાગનું થાય?", "(2) જો ગોલકની ત્રિજ્યા અડધી કરવામાં આવે, તો તેનું ઘનફળ મૂળ ઘનફળના કેટલામાં ભાગનું થાય?"],
+        colB: ["(a) 1/8 ભાગનું", "(b) 1/2 ભાગનું", "(c) 1/4 ભાગનું"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+ધારો કે મૂળ ત્રિજ્યા <b>r</b> છે, તો નવી ત્રિજ્યા <b>R = r/2</b> થાય.<br>
+<b>(1) નવું પૃષ્ઠફળ</b> = 4πR² = 4π(r/2)² = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>4</span></span>(4πr²). તેથી પૃષ્ઠફળ મૂળ પૃષ્ઠફળના <b>1/4 ભાગનું</b> થાય.<br>
+<b>(2) નવું ઘનફળ</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πR³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>π(r/2)³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>8</span></span>(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>πr³). તેથી ઘનફળ મૂળ ઘનફળના <b>1/8 ભાગનું</b> થાય.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) જો નળાકારની ત્રિજ્યા બમણી અને ઊંચાઈ અડધી કરવામાં આવે, તો તેની વક્રસપાટીનું ક્ષેત્રફળ...", "(2) જો નળાકારની ત્રિજ્યા બમણી અને ઊંચાઈ અડધી કરવામાં આવે, તો તેનું ઘનફળ..."],
+        colB: ["(a) બમણું થાય", "(b) સમાન રહે", "(c) અડધું થાય"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+અહીં નવી ત્રિજ્યા <b>R = 2r</b> અને નવી ઊંચાઈ <b>H = h/2</b> છે.<br>
+<b>(1) નવી વક્રસપાટી</b> = 2πRH = 2π(2r)(h/2) = <b>2πrh</b> (મૂળ જેટલી જ). તેથી ક્ષેત્રફળ <b>સમાન રહે</b>.<br>
+<b>(2) નવું ઘનફળ</b> = πR²H = π(2r)²(h/2) = π(4r²)(h/2) = <b>2πr²h</b>. તેથી ઘનફળ <b>બમણું થાય</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) જો શંકુની ત્રિજ્યા અડધી અને ઊંચાઈ બમણી કરવામાં આવે, તો તેનું ઘનફળ મૂળ ઘનફળ કરતાં...", "(2) જો શંકુની ત્રિજ્યા અડધી અને તિર્યક ઊંચાઈ બમણી કરવામાં આવે, તો તેની વક્રસપાટીનું ક્ષેત્રફળ..."],
+        colB: ["(a) સમાન રહે", "(b) બમણું થાય", "(c) અડધું થાય"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) નવું ઘનફળ:</b> અહીં R = r/2 અને H = 2h.<br>
+નવું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>π(r/2)²(2h) = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>π(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">r²</span><br><span>4</span></span>)(2h) = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>2</span></span>(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h). તેથી ઘનફળ <b>અડધું થાય</b>.<br>
+<b>(2) નવી વક્રસપાટી:</b> અહીં R = r/2 અને L = 2l.<br>
+નવી વક્રસપાટી = πRL = π(r/2)(2l) = <b>πrl</b>. તેથી ક્ષેત્રફળ <b>સમાન રહે</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) જો ગોલકની ત્રિજ્યામાં 10% નો વધારો કરવામાં આવે, તો તેના પૃષ્ઠફળમાં થતો ટકાવારી વધારો", "(2) જો સમઘનની દરેક ધારમાં 10% નો વધારો કરવામાં આવે, તો તેના ઘનફળમાં થતો ટકાવારી વધારો"],
+        colB: ["(a) 33.1%", "(b) 21%", "(c) 30%"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી (Nj Classes ની શોર્ટકટ):</strong><br>
+ધારો કે મૂળ માપ <b>10</b> છે. 10% વધતાં નવું માપ = <b>11</b> થાય.<br>
+<b>(1) પૃષ્ઠફળ (વર્ગના સમપ્રમાણમાં):</b> મૂળ 10² = 100 ⇒ નવું 11² = 121.<br>
+વધારો = 121 - 100 = <b>21%</b>.<br>
+<b>(2) ઘનફળ (ઘનના સમપ્રમાણમાં):</b> મૂળ 10³ = 1000 ⇒ નવું 11³ = 1331.<br>
+વધારો = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">1331 - 1000</span><br><span>1000</span></span> × 100 = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">331</span><br><span>10</span></span> = <b>33.1%</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) જો નળાકારની ઊંચાઈ અચળ રાખીને ત્રિજ્યામાં 20% વધારો કરવામાં આવે, તો તેની વક્રસપાટીના ક્ષેત્રફળમાં થતો વધારો", "(2) જો નળાકારની ઊંચાઈ અચળ રાખીને ત્રિજ્યામાં 20% વધારો કરવામાં આવે, તો તેના ઘનફળમાં થતો વધારો"],
+        colB: ["(a) 44%", "(b) 20%", "(c) 40%"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+ધારો કે મૂળ ત્રિજ્યા <b>10</b> છે. 20% વધતાં નવી ત્રિજ્યા = <b>12</b> થાય (અહીં h અચળ છે).<br>
+<b>(1) વક્રસપાટી (2πrh):</b> આમાં r ની માત્ર 1 જ ઘાત હોવાથી ત્રિજ્યા જેટલો જ એટલે કે <b>20%</b> વધારો થાય.<br>
+<b>(2) ઘનફળ (πr²h):</b> આમાં r² હોવાથી મૂળ 10² = 100 અને નવું 12² = 144 થાય.<br>
+તેથી ઘનફળમાં વધારો = 144 - 100 = <b>44%</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) બે ગોલકોની ત્રિજ્યાનો ગુણોત્તર 2 : 3 હોય, તો તેમના પૃષ્ઠફળનો ગુણોત્તર", "(2) બે ગોલકોની ત્રિજ્યાનો ગુણોત્તર 2 : 3 હોય, તો તેમના ઘનફળનો ગુણોત્તર"],
+        colB: ["(a) 8 : 27", "(b) 4 : 9", "(c) 6 : 9"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+અહીં r₁ : r₂ = <b>2 : 3</b> આપેલ છે.<br>
+<b>(1) પૃષ્ઠફળનો ગુણોત્તર</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">4πr₁²</span><br><span>4πr₂²</span></span> = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">r₁</span><br><span>r₂</span></span>)² = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>)² = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>9</span></span> = <b>4 : 9</b>.<br>
+<b>(2) ઘનફળનો ગુણોત્તર</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">(4/3)πr₁³</span><br><span>(4/3)πr₂³</span></span> = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">r₁</span><br><span>r₂</span></span>)³ = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>)³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">8</span><br><span>27</span></span> = <b>8 : 27</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) બે ગોલકોના ઘનફળનો ગુણોત્તર 64 : 27 હોય, તો તેમની ત્રિજ્યાનો ગુણોત્તર", "(2) બે ગોલકોના ઘનફળનો ગુણોત્તર 64 : 27 હોય, તો તેમના પૃષ્ઠફળનો ગુણોત્તર"],
+        colB: ["(a) 16 : 9", "(b) 8 : 9", "(c) 4 : 3"],
+        ans: `(1) - (c), (2) - (a)<br><br><strong>સમજૂતી (Nj Classes ની શોર્ટકટ):</strong><br>
+<b>(1) ત્રિજ્યાનો ગુણોત્તર:</b> ઘનફળ પરથી ત્રિજ્યા શોધવા ઘનમૂળ (∛) લેવું.<br>
+r₁ : r₂ = ∛64 : ∛27 = <b>4 : 3</b>.<br>
+<b>(2) પૃષ્ઠફળનો ગુણોત્તર:</b> ત્રિજ્યાના ગુણોત્તરનો વર્ગ કરતાં પૃષ્ઠફળનો ગુણોત્તર મળે.<br>
+S₁ : S₂ = 4² : 3² = <b>16 : 9</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) બે સમઘનોના ઘનફળનો ગુણોત્તર 1 : 27 હોય, તો તેમના કુલ પૃષ્ઠફળનો ગુણોત્તર", "(2) બે સમઘનોના કુલ પૃષ્ઠફળનો ગુણોત્તર 4 : 25 હોય, તો તેમના ઘનફળનો ગુણોત્તર"],
+        colB: ["(a) 8 : 125", "(b) 1 : 9", "(c) 1 : 3"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1)</b> ઘનફળ l₁³ : l₂³ = 1 : 27 ⇒ ઘનમૂળ લેતાં બાજુઓનો ગુણોત્તર l₁ : l₂ = 1 : 3.<br>
+તેથી પૃષ્ઠફળનો ગુણોત્તર = l₁² : l₂² = 1² : 3² = <b>1 : 9</b>.<br>
+<b>(2)</b> પૃષ્ઠફળ l₁² : l₂² = 4 : 25 ⇒ વર્ગમૂળ લેતાં બાજુઓનો ગુણોત્તર l₁ : l₂ = 2 : 5.<br>
+તેથી ઘનફળનો ગુણોત્તર = l₁³ : l₂³ = 2³ : 5³ = <b>8 : 125</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) બે નળાકારોની ત્રિજ્યાનો ગુણોત્તર 2 : 3 અને ઊંચાઈનો ગુણોત્તર 5 : 3 હોય, તો તેમની વક્રસપાટીના ક્ષેત્રફળનો ગુણોત્તર", "(2) ઉપરોક્ત બંને નળાકારોના ઘનફળનો ગુણોત્તર"],
+        colB: ["(a) 20 : 27", "(b) 10 : 9", "(c) 10 : 27"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+અહીં r₁/r₂ = 2/3 અને h₁/h₂ = 5/3 આપેલ છે.<br>
+<b>(1) વક્રસપાટીનો ગુણોત્તર</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">2πr₁h₁</span><br><span>2πr₂h₂</span></span> = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">r₁</span><br><span>r₂</span></span>)(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">h₁</span><br><span>h₂</span></span>) = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span> × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">5</span><br><span>3</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">10</span><br><span>9</span></span> = <b>10 : 9</b>.<br>
+<b>(2) ઘનફળનો ગુણોત્તર</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">πr₁²h₁</span><br><span>πr₂²h₂</span></span> = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>)² × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">5</span><br><span>3</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>9</span></span> × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">5</span><br><span>3</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">20</span><br><span>27</span></span> = <b>20 : 27</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) બે શંકુઓની ઊંચાઈનો ગુણોત્તર 1 : 3 અને ત્રિજ્યાનો ગુણોત્તર 3 : 1 હોય, તો તેમના ઘનફળનો ગુણોત્તર", "(2) સમાન ઘનફળ ધરાવતા બે શંકુઓની ત્રિજ્યાનો ગુણોત્તર 2 : 3 હોય, તો તેમની ઊંચાઈનો ગુણોત્તર"],
+        colB: ["(a) 9 : 4", "(b) 3 : 1", "(c) 1 : 3"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) ઘનફળનો ગુણોત્તર</b> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">(1/3)πr₁²h₁</span><br><span>(1/3)πr₂²h₂</span></span> = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">3</span><br><span>1</span></span>)² × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">9</span><br><span>3</span></span> = <b>3 : 1</b>.<br>
+<b>(2) સમાન ઘનફળ માટે:</b> (1/3)πr₁²h₁ = (1/3)πr₂²h₂ ⇒ r₁²h₁ = r₂²h₂.<br>
+તેથી <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">h₁</span><br><span>h₂</span></span> = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">r₂</span><br><span>r₁</span></span>)² = (<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">3</span><br><span>2</span></span>)² = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">9</span><br><span>4</span></span> = <b>9 : 4</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 64 સેમી³ ઘનફળ ધરાવતા બે સમઘનોને છેડેથી જોડીને બનાવેલા લંબઘનની લંબાઈ", "(2) 27 સેમી³ ઘનફળ ધરાવતા બે સમઘનોને છેડેથી જોડીને બનાવેલા લંબઘનનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 90 સેમી²", "(b) 8 સેમી", "(c) 108 સેમી²"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1)</b> સમઘનનું ઘનફળ a³ = 64 ⇒ બાજુ a = ∛64 = 4 સેમી. બે સમઘન જોડતાં લંબઘનની લંબાઈ = 4 + 4 = <b>8 સેમી</b>.<br>
+<b>(2)</b> સમઘનનું ઘનફળ a³ = 27 ⇒ બાજુ a = ∛27 = 3 સેમી. બે સમઘન જોડતાં લંબઘનના માપ l = 6, b = 3, h = 3 થાય.<br>
+કુલ પૃષ્ઠફળ = 2(lb + bh + hl) = 2(6×3 + 3×3 + 3×6) = 2(18 + 9 + 18) = 2(45) = <b>90 સેમી²</b>. (શોર્ટકટ: 10a² = 10 × 3² = 90 સેમી².)`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 3.5 સેમી ત્રિજ્યાવાળા અર્ધગોલક પર તેટલી જ ત્રિજ્યાનો શંકુ ગોઠવી બનાવેલા રમકડાની કુલ ઊંચાઈ 15.5 સેમી છે, તો શંકુની ઊંચાઈ (h)", "(2) ઉપરોક્ત રમકડામાં શંકુની તિર્યક ઊંચાઈ (l)"],
+        colB: ["(a) 12.5 સેમી", "(b) 12 સેમી", "(c) 19 સેમી"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી (સ્વાધ્યાય 12.1 દાખલો 3):</strong><br>
+<b>(1) શંકુની ઊંચાઈ (h):</b> રમકડાની કુલ ઊંચાઈમાંથી અર્ધગોલકની ત્રિજ્યા (3.5 સેમી) બાદ કરવી પડે.<br>
+h = 15.5 - 3.5 = <b>12 સેમી</b>.<br>
+<b>(2) શંકુની તિર્યક ઊંચાઈ (l):</b> l = √(r² + h²) = √(3.5² + 12²) = √(12.25 + 144) = √156.25 = <b>12.5 સેમી</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 14 મિમી કુલ લંબાઈ અને 5 મિમી વ્યાસવાળી કેપ્સ્યૂલના નળાકાર ભાગની લંબાઈ", "(2) 5 સેમી કુલ લંબાઈ અને 2.8 સેમી વ્યાસવાળા ગુલાબજાંબુના નળાકાર ભાગની લંબાઈ"],
+        colB: ["(a) 2.2 સેમી", "(b) 9 મિમી", "(c) 11.5 મિમી"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+બંને છેડે અર્ધગોલક હોવાથી નળાકાર ભાગની લંબાઈ = કુલ લંબાઈ - (2 × ત્રિજ્યા) = <b>કુલ લંબાઈ - વ્યાસ</b>.<br>
+<b>(1) કેપ્સ્યૂલ (સ્વાધ્યાય 12.1):</b> ત્રિજ્યા r = 2.5 મિમી. નળાકાર લંબાઈ = 14 - (2.5 + 2.5) = 14 - 5 = <b>9 મિમી</b>.<br>
+<b>(2) ગુલાબજાંબુ (સ્વાધ્યાય 12.2):</b> ત્રિજ્યા r = 1.4 સેમી. નળાકાર લંબાઈ = 5 - (1.4 + 1.4) = 5 - 2.8 = <b>2.2 સેમી</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 7 સેમી બાજુવાળા સમઘન પર મૂકી શકાય તેવા મોટામાં મોટા અર્ધગોલકની ત્રિજ્યા", "(2) 7 સેમી બાજુવાળા સમઘન પર 7 સેમી વ્યાસનો અર્ધગોલક મૂકતાં બનતા પદાર્થનું કુલ પૃષ્ઠફળ"],
+        colB: ["(a) 332.5 સેમી²", "(b) 3.5 સેમી", "(c) 294 સેમી²"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી (સ્વાધ્યાય 12.1 દાખલો 4):</strong><br>
+<b>(1) મહત્તમ ત્રિજ્યા:</b> અર્ધગોલકનો મહત્તમ વ્યાસ સમઘનની બાજુ (7 સેમી) જેટલો થાય. તેથી ત્રિજ્યા r = 7/2 = <b>3.5 સેમી</b>.<br>
+<b>(2) કુલ પૃષ્ઠફળ:</b> 6a² + πr² = 6(7)² + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">22</span><br><span>7</span></span> × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">7</span><br><span>2</span></span> × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">7</span><br><span>2</span></span> = 294 + <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">77</span><br><span>2</span></span> = 294 + 38.5 = <b>332.5 સેમી²</b>.`
+    },
+   {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 0.5 સેમી ત્રિજ્યાવાળી એક ગોળાકાર લખોટીનું ઘનફળ", "(2) (200π/3) સેમી³ ઘનફળ ધરાવતા પાણીથી ભરેલા શંકુમાંથી ચોથા ભાગનું પાણી બહાર કાઢવા માટે જરૂરી 0.5 સેમી ત્રિજ્યાવાળી લખોટીઓની સંખ્યા"],
+        colB: ["(a) 100", "(b) (1/6)π સેમી³", "(c) 50"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી (સ્વાધ્યાય 12.2 દાખલો 5):</strong><br>
+<b>(1) એક લખોટીનું ઘનફળ:</b> r = 0.5 = 1/2 સેમી.<br>
+ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>π(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>2</span></span>)³ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>3</span></span>π × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>8</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>6</span></span><b>π સેમી³</b>.<br>
+<b>(2) લખોટીઓની સંખ્યા:</b> બહાર વહેતા પાણીનું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>4</span></span> × <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">200π</span><br><span>3</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">50π</span><br><span>3</span></span> સેમી³.<br>
+સંખ્યા = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">બહાર વહેલું પાણી</span><br><span>1 લખોટીનું ઘનફળ</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">50π/3</span><br><span>π/6</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">50</span><br><span>3</span></span> × 6 = <b>100</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) l લંબાઈ, b પહોળાઈ અને H ઊંચાઈના લંબઘનમાંથી r ત્રિજ્યા અને h ઊંચાઈના 4 શંકુ આકારના ખાડા કોતરીને બનાવેલી કલમદાનીમાં વધેલા લાકડાનું ઘનફળ", "(2) r ત્રિજ્યા અને H ઊંચાઈના નળાકાર ગ્લાસના તળિયે અંદરની તરફ r ત્રિજ્યાનો અર્ધગોળાકાર ઉપસેલો ભાગ હોય, તો ગ્લાસની વાસ્તવિક ક્ષમતા"],
+        colB: ["(a) πr²H - (2/3)πr³", "(b) lbH - (4/3)πr²h", "(c) πr²H + (2/3)πr³"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) કલમદાનીમાં વધેલું લાકડું:</b> લંબઘનનું ઘનફળ - 4 × (એક શંકુનું ઘનફળ) = lbH - 4(<span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h) = <b>lbH - (4/3)πr²h</b>.<br>
+<b>(2) ગ્લાસની વાસ્તવિક ક્ષમતા:</b> અંદરની તરફ અર્ધગોળાકાર ઉપસેલો ભાગ હોવાથી તેટલી જગ્યામાં પ્રવાહી સમાતું નથી, તેથી નળાકારના ઘનફળમાંથી અર્ધગોલકનું ઘનફળ <b>બાદ</b> થાય = <b>πr²H - (2/3)πr³</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) સમાન ત્રિજ્યા (r) અને સમાન ઊંચાઈ (h = r) ધરાવતા શંકુ, અર્ધગોલક અને નળાકારના ઘનફળનો ગુણોત્તર", "(2) સમાન ત્રિજ્યા (r) ધરાવતા અર્ધગોલકની વક્રસપાટી, બંધ અર્ધગોલકનું કુલ પૃષ્ઠફળ અને ગોલકના કુલ પૃષ્ઠફળનો ગુણોત્તર"],
+        colB: ["(a) 2 : 3 : 4", "(b) 1 : 2 : 3", "(c) 1 : 3 : 2"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+<b>(1) ઘનફળનો ગુણોત્તર (જ્યારે h = r):</b><br>
+શંકુ : અર્ધગોલક : નળાકાર = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr³ : <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">2</span><br><span>3</span></span>πr³ : πr³.<br>
+ત્રણેયને 3 વડે ગુણીને πr³ ઉડાડતાં = <b>1 : 2 : 3</b>.<br>
+<b>(2) પૃષ્ઠફળનો ગુણોત્તર:</b> 2πr² : 3πr² : 4πr² = <b>2 : 3 : 4</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) r ત્રિજ્યા અને 2r ઊંચાઈ ધરાવતા નળાકારમાં બરાબર સમાઈ શકે તેવા ગોલકનું પૃષ્ઠફળ અને નળાકારની વક્રસપાટીના ક્ષેત્રફળનો ગુણોત્તર", "(2) ઉપરોક્ત ગોલક અને નળાકારના ઘનફળનો ગુણોત્તર"],
+        colB: ["(a) 2 : 3", "(b) 1 : 1", "(c) 1 : 2"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+અહીં નળાકારની ત્રિજ્યા r અને ઊંચાઈ <b>h = 2r</b> છે, તથા તેમાં સમાયેલા ગોલકની ત્રિજ્યા પણ <b>r</b> છે.<br>
+<b>(1) પૃષ્ઠફળનો ગુણોત્તર:</b> ગોલકનું પૃષ્ઠફળ = 4πr² અને નળાકારની વક્રસપાટી = 2πrh = 2πr(2r) = 4πr².<br>
+ગુણોત્તર = 4πr² : 4πr² = <b>1 : 1</b>.<br>
+<b>(2) ઘનફળનો ગુણોત્તર:</b> ગોલકનું ઘનફળ = (4/3)πr³ અને નળાકારનું ઘનફળ = πr²h = πr²(2r) = 2πr³.<br>
+ગુણોત્તર = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 3px;">(4/3)πr³</span><br><span>2πr³</span></span> = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">4</span><br><span>6</span></span> = <b>2 : 3</b>.`
+    },
+    {
+        chapter: 12, marks: 2,
+        q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:",
+        colA: ["(1) 3 સેમી, 4 સેમી અને 5 સેમી બાજુઓ ધરાવતા કાટકોણ ત્રિકોણને 4 સેમી બાજુને અક્ષ ગણી પરિભ્રમણ આપતાં બનતા શંકુનું ઘનફળ", "(2) ઉપરોક્ત કાટકોણ ત્રિકોણને 3 સેમી બાજુને અક્ષ ગણી પરિભ્રમણ આપતાં બનતા શંકુનું ઘનફળ"],
+        colB: ["(a) 16π સેમી³", "(b) 12π સેમી³", "(c) 20π સેમી³"],
+        ans: `(1) - (b), (2) - (a)<br><br><strong>સમજૂતી:</strong><br>
+કાટકોણ ત્રિકોણને જે કાટખૂણો બનાવતી બાજુને અક્ષ ગણી ફેરવવામાં આવે, તે બાજુ શંકુની <b>ઊંચાઈ (h)</b> બને અને બીજી બાજુ <b>ત્રિજ્યા (r)</b> બને.<br>
+<b>(1) 4 સેમી બાજુને અક્ષ ગણતાં:</b> h = 4 સેમી અને r = 3 સેમી.<br>
+શંકુનું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span> × π × 3² × 4 = 3 × 4π = <b>12π સેમી³</b>.<br>
+<b>(2) 3 સેમી બાજુને અક્ષ ગણતાં:</b> h = 3 સેમી અને r = 4 સેમી.<br>
+શંકુનું ઘનફળ = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span>πr²h = <span style="display:inline-block;vertical-align:middle;text-align:center;"><span style="border-bottom:1px solid currentColor;padding:0 2px;">1</span><br><span>3</span></span> × π × 4² × 3 = <b>16π સેમી³</b>.`
+    },
+    
     { 
         chapter: 13, marks: 2, 
         q: "નીચેના જોડકાં યોગ્ય રીતે જોડો:", 
